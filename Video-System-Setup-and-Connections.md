@@ -1,6 +1,6 @@
 Welcome! This How-To Guide provides step-by-step instructions to set up a video capture system and troubleshooting tips to help figure out what went wrong!
 
-To jump straight to the full video setup image, click here. (LINK)
+To jump straight to the full video setup image, click [here.](https://github.com/thallowell11/Design-Science/wiki/Video-System-Setup-and-Connections/#2-camera-setup)
 
 This guide begins with a description of each piece of equipment, followed by their connection schematics. This setup guide can be used for testing rooms and travel kits alike, although exact setups may differ depending on individual project needs. Happy connecting!
 
@@ -61,7 +61,36 @@ One of the HDMI outputs from the splitter goes into the HDMI-SDI converter, whic
 
 The Intensity Shuttle (from Black Magic) is an HD/SD video capture and playback device that captures and compiles the converted camera signals and transmits them via USB to the Wirecast computer.
 
-The Intensity Shuttle is often the culprit for many video cap
+The Intensity Shuttle is often the culprit for many video capture issues. Try disconnecting the blue USB cord from the Wirecast computer and Intensity Shuttle, then replug and open the Wirecast file again.
+
 ### Atomos Samurai
+
+![image](https://user-images.githubusercontent.com/29443630/160675902-e3bb1e62-ad72-497c-bb21-d517c303f3fd.png)
+
+The Samurai is a secondary backup device that will continue to record the video and audio feed if the Wirecast system fails. If Wirecast footage is corrupted, the Samurai file can be converted and used as a replacement. The Samurai also captures the data at a higher bit rate, which allows for higher resolution footage, if the client requests.
+
 ### Zoom H2next Handy Recorder
+
+![image](https://user-images.githubusercontent.com/29443630/160676187-e7d45299-1ba2-4654-8db5-9e44f37e4793.png)
+
+The H2next Handy recorder is a portable recording device that we use to capture audio feeds during study sessions. *Note there are other recording microphones in some testing rooms! They function in similar ways.*
+
+The audio device splits into 2 different paths leading to the Wirecast computer and Samurai.
+
 ### Wirecast Laptop
+
+![image](https://user-images.githubusercontent.com/29443630/160676422-81deaafe-bf2f-4079-a3fe-b6395c058f92.png)
+
+The Wirecast computer runs software designed to record multiple video sources in sync. This allows us to collect data during HF studies on and off site. The Wirecast software also streams the data to our streaming links for livestream viewing.
+
+A few notes about the Wirecast computers:
+
+* DO NOT update any software onto the Wirecast computer
+
+* DO NOT log into the interned using a Wirecast computer
+
+* The C: drive on the computer should have a minimum of 80GB of space to avoid losing data during the study.
+
+## 2 Camera Setup
+
+
