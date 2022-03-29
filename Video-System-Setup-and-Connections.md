@@ -93,4 +93,27 @@ A few notes about the Wirecast computers:
 
 ## 2 Camera Setup
 
+![image](https://user-images.githubusercontent.com/29443630/160676993-c8b5a565-8bed-44c1-a321-f9ecd6cf9c8f.png)
+
+### Cameras -> C2-750
+
+The setup above shows a 2 camera setup, in which 2 cameras are connected to 1 T-C2-750 via HDMI cords and DVI adapters.
+
+![image](https://user-images.githubusercontent.com/29443630/160677192-c6269051-1665-449a-b2af-24c8b3f47232.png)
+
+### C2-750 -> HDMI Splitter -> HDMI-SDI + Intensity Shuttle
+
+The T-C2-750 is then connected to the 1:4 HDMI splitter (into the IN). The HDMI splitter sends one HDMI signal to the Intensity Shuttle and on HDMI signal to the HDMI-SDI converter. This will then send an SDI signal to the Samurai for backup. A third HDMI can be connected to an external monitor (e.g. the back room TV).
+
+![image](https://user-images.githubusercontent.com/29443630/160677557-cd611cd6-ee60-4962-9904-bceada226ebe.png)
+
+### HDMI-SDI + Intensity Shuttle -> Mic -> Wirecast
+
+From the HDMI-SDI converter, the SDI signal is transmitted to the Samurai directly. From the Intensity Shuttle, the blue USB 2.0 transmits to the Wirecast computer.
+
+From the microphone output, an aux cable with a splitter transmits the audio feed directly to the Samurai and Wirecast computer. *The aux cord should be plugged into the microphone input on the Wirecast computer!*
+
+![image](https://user-images.githubusercontent.com/29443630/160678467-267405eb-fac4-427a-9ed5-fe9d68775eb9.png)
+
+
 
