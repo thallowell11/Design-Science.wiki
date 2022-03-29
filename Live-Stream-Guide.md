@@ -3,7 +3,10 @@ This Guide contains step-by-step instructions for livestream setup and removal f
 To set up a stream, complete 
 
 [StreamGuys Setup](https://github.com/thallowell11/Design-Science/wiki/Live-Stream-Guide/#streamguys-setup)
+
 [WOWZA Setup](https://github.com/thallowell11/Design-Science/wiki/Live-Stream-Guide/#wowza-setup)
+
+[Wirecast Setup](https://github.com/thallowell11/Design-Science/wiki/Live-Stream-Guide/#wirecast-setup)
 
 # Pre-Project Live Stream Setup
 
@@ -110,6 +113,32 @@ A few things to note:
 
 * Let us know if there are issues accessing the video from the link, we can try to troubleshoot issues on our end if someone has trouble remotely.
  
+### Wirecast Setup
 
+Now that your stream has been set up on StreamGuys and activated on WOWZA, it's time to link your Wirecast computer with the streaming link.
+
+1. On the streaming laptop, open the Wirecast file related to your project. (For detailed Wirecast setup, see LINK OTHER PAGE HERE)
+
+2. In Wirecast, go to `Broadcast`-> `Broadcast Settings.
+   a. Make sure the `rtmp address` and the `path to the project` checkboxes are checked, then click on the `rtmp address` line to highlight it.
+   
+   b. Ensure the following settings for the `rtmp address`: *Note you should only be changing the Stream #*
+
+*Encoder preset:* **Flash 360p 16:9 (640x360)**
+
+*Destination:* **RTMP Flash Server**
+
+*Address:* **rtmp://50.31.145.126/ds-origin**
+
+> > *Stream:* **dsstream#**
+
+*User Agent:* **Wirecast/FM 1.0**
+
+![image](https://user-images.githubusercontent.com/29443630/160656027-bf72639c-4339-42b7-9f82-24c4a0eb4a44.png)
+
+**MAKE SURE TO SAVE YOUR WIRECAST FILE TO SAVE THESE SETTINGS!!!**
+
+
+Hooray! Your stream should be up and running. To test, begin broadcasting on the Wirecast computer. Open the link and use the User Name and Password assigned to the project. You should see a stream now! If you don't follow the troubleshooting steps below
 
 
