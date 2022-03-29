@@ -2,13 +2,14 @@ This Guide contains step-by-step instructions for livestream setup and removal f
 
 To set up a stream, complete 
 
-[Pre-Project Live Stream Setup](https://github.com/thallowell11/Design-Science/wiki/Live-Stream-Guide/#pre-project-live-stream-setup)
+[StreamGuys Setup](https://github.com/thallowell11/Design-Science/wiki/Live-Stream-Guide/#streamguys-setup)
+[WOWZA Setup](https://github.com/thallowell11/Design-Science/wiki/Live-Stream-Guide/#wowza-setup)
 
 # Pre-Project Live Stream Setup
 
 **Begin by determining which stream you will be using by filling out the Stream Assignment Log (LINK THIS)** 
 
-### StreamGuys
+### StreamGuys Setup
 To get started, open the [StreamGuys Admin Portal](https://bliss.streamguys.com).
 
 1. Log in with the credentials listed on the Employee Access Passwords. (LINK THIS) **DO NOT GIVE THIS INFORMATION TO THE CLIENT!**
@@ -78,5 +79,5 @@ A few things to note:
 * Let us know if there are issues accessing the video from the link, we can try to troubleshoot issues on our end if someone has trouble remotely.
  
 
-
+### WOWZA Setup
 
