@@ -1,12 +1,16 @@
 This Guide contains step-by-step instructions for livestream setup and removal for before and after projects. 
 
-To set up a stream, complete 
+To set up a stream, complete the following steps:
 
 [StreamGuys Setup](https://github.com/thallowell11/Design-Science/wiki/Live-Stream-Guide/#streamguys-setup)
 
 [WOWZA Setup](https://github.com/thallowell11/Design-Science/wiki/Live-Stream-Guide/#wowza-setup)
 
 [Wirecast Setup](https://github.com/thallowell11/Design-Science/wiki/Live-Stream-Guide/#wirecast-setup)
+
+If you are having difficulty with your stream, see [Streaming Troubleshooting](https://github.com/thallowell11/Design-Science/wiki/Live-Stream-Guide/#streaming-troubleshooting)
+
+Once a project is complete, please complete [Post-Project Stream Deactivation](https://github.com/thallowell11/Design-Science/wiki/Live-Stream-Guide/#post-project-stream-deactivation) to ensure that streams are available for use by future teams!
 
 # Pre-Project Live Stream Setup
 
@@ -141,4 +145,6 @@ Now that your stream has been set up on StreamGuys and activated on WOWZA, it's 
 
 Hooray! Your stream should be up and running. To test, begin broadcasting on the Wirecast computer. Open the link and use the User Name and Password assigned to the project. You should see a stream now! If you don't follow the troubleshooting steps below
 
+### Streaming Troubleshooting
 
+# Post-Project Stream Deactivation
