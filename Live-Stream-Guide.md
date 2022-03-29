@@ -148,3 +148,27 @@ Hooray! Your stream should be up and running. To test, begin broadcasting on the
 ### Streaming Troubleshooting
 
 # Post-Project Stream Deactivation
+
+### Deactivate WOWZA Stream Manager
+
+1. Deactivate the the stream using the [StreamGuys WOWZA Stream Manager](http://designscience.streamguys1.com:8086/streammanager)
+
+   a. Find your stream's Group ID and click `stop receiving stream`
+
+![image](https://user-images.githubusercontent.com/29443630/160657800-6e847302-0ffc-4f3d-9eeb-eee5ce78471c.png)
+
+### Change Usernames in StreamGuys
+
+1. Change the usernames for your project back to the defaults through the [StreamGuys Admin Portal](https://bliss.streamguys.com/)
+
+   a. Open `Manage Users`.
+
+   b. Filter by the User Name you created for the project (e.g. JJSV-ELITA)
+
+   c. Change **ONLY** the `User Name` to match the `Middle Name` field. It should look something like `str4-user0`
+
+![image](https://user-images.githubusercontent.com/29443630/160658770-6653a35e-09e5-4fd7-a6d3-3fe8a5130f6c.png)
+
+2. Click `Submit` and you are all done!
+
+**DO NOT FORGET TO REMOVE YOUR PROJECT AND TEAM FROM THE STREAM ASSIGNMENT LOG!**
