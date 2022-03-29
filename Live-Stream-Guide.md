@@ -53,9 +53,46 @@ When finished, click the `Submit` button.
 
    c. When finished, click `Logout` in the admin portal.
 
-### Streaming Information Email Template 
 
-**NOTE: MAKE SURE TO CHANGE THE LINK TO THE CORRECT STREAM NUMBER!!!**
+
+### WOWZA Setup
+
+Now that you have set up your stream through StreamGuys, you need to activate your stream using the WOWZA Stream Manager. 
+
+1. To begin, visit [WOWZA Stream Manager](http://designscience.streamguys1.com:8086/streammanager). If prompted, enter the credentials listed on the Employee Access Passwords. (LINK THIS). 
+
+![image](https://user-images.githubusercontent.com/29443630/160640834-07f066fb-ee53-4bc2-b323-f97222df13b2.png)
+
+2. Find your stream's Group ID and click `start receiving stream`.
+
+![image](https://user-images.githubusercontent.com/29443630/160641034-ec7824c2-e87a-4ae3-996d-e35ecfe9ebc6.png)
+
+3. **VERY IMPORTANT** In the Start Receiving Stream window, select `liverepeater`. In the Stream Name field, type your Stream ID and add `.stream` at the end.
+
+![image](https://user-images.githubusercontent.com/29443630/160652651-0fbbfdfa-4975-48e5-93f7-e1431b29de5a.png)
+
+
+### Your stream is now active and ready to send to the client! Use the table below to send the correct link to the client.
+
+| Stream #    | Stream Player Link|
+| ----------- | ----------- |
+| Stream 1    | Title       |
+| Paragraph   | Text        |
+
+|Stream # |Stream Player Link|
+| ----------- | ----------- |
+|Stream 1 | https://designscience-player.streamguys1.com/designscience/ds1/index.php |
+|Stream 2 | https://designscience-player.streamguys1.com/designscience/ds2/index.php |
+|Stream 3 | https://designscience-player.streamguys1.com/designscience/ds3/index.php |
+|Stream 4 | https://designscience-player.streamguys1.com/designscience/ds4/index.php |
+|Stream 5 | https://designscience-player.streamguys1.com/designscience/ds5/index.php |
+|Stream 6 | https://designscience-player.streamguys1.com/designscience/ds6/index.php |
+|Stream 7 | https://designscience-player.streamguys1.com/designscience/ds7/index.php |
+|Stream 8 | https://designscience-player.streamguys1.com/designscience/ds8/index.php |
+|Stream 9 | https://designscience-player.streamguys1.com/designscience/ds9/index.php |
+|Stream 10 | https://designscience-player.streamguys1.com/designscience/ds10/index.php |
+
+### Streaming Information Email Template 
 
 Please find the streaming link and login information below: 
 
@@ -79,5 +116,5 @@ A few things to note:
 * Let us know if there are issues accessing the video from the link, we can try to troubleshoot issues on our end if someone has trouble remotely.
  
 
-### WOWZA Setup
+
 
