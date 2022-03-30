@@ -79,7 +79,9 @@ Now that you have set up your stream through StreamGuys, you need to activate yo
 ![image](https://user-images.githubusercontent.com/29443630/160652651-0fbbfdfa-4975-48e5-93f7-e1431b29de5a.png)
 
 
-### Your stream is now active and ready to send to the client! Use the table and template below to send the correct link to the client.
+### Send to Client!
+
+Your stream is now active and ready to send to the client! Use the table and template below to send the correct link to the client.
 
 |Stream # |Stream Player Link|
 | ----------- | ----------- |
